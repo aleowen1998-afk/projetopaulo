@@ -1,0 +1,549 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Paulo Rocha - Personal Trainer</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header" id="header">
+        <nav class="nav container">
+            <div class="logo-container">
+                <img src="logopaulo2.png" alt="Paulo Rocha" class="logo">
+            </div>
+            <ul class="nav-menu" id="nav-menu">
+                <li class="nav-item">
+                    <a href="#inicio" class="nav-link">Início</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#servicos" class="nav-link">Serviços</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#sobre" class="nav-link">Sobre</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#qualificacoes" class="nav-link">Qualificações</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#material" class="nav-link">Material</a>
+                </li>
+                <li class="nav-item">
+                    <a href="https://prpersonaloficial.blogspot.com/?m=1" class="nav-link" target="_blank">Blog</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#redes-sociais" class="nav-link">Redes Sociais</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#contato" class="nav-link">Contato</a>
+                </li>
+            </ul>
+            <div class="nav-toggle" id="nav-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Seção Início com Banner Rotativo -->
+    <section class="hero" id="inicio">
+        <div class="hero-slider">
+            <div class="slide active">
+                <img src="teste5.png" alt="Banner 1">
+                <div class="slide-overlay"></div>
+            </div>
+            <div class="slide">
+                <img src="teste2.png" alt="Banner 2">
+                <div class="slide-overlay"></div>
+            </div>
+            <div class="slide">
+                <img src="h3.jpeg" alt="Banner 4">
+                <div class="slide-overlay"></div>
+            </div>
+        </div>
+        <div class="hero-content">
+            <h1 class="hero-title">“Que possamos alcançar o máximo do nosso potencial”</h1>
+            <p class="hero-subtitle">Performance não é sorte, é método!</p>
+            <a href="https://wa.me/554784267501" class="btn-agendar" target="_blank">Agendar agora!</a>
+        </div>
+        <div class="slider-indicators">
+            <span class="indicator active" data-slide="0"></span>
+            <span class="indicator" data-slide="1"></span>
+            <span class="indicator" data-slide="2"></span>
+        </div>
+    </section>
+
+    <!-- Seção Estatísticas -->
+    <section class="stats-section">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <div class="stat-number" data-target="150">0</div>
+                    <div class="stat-label">Alunos Treinados</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number" data-target="5">0</div>
+                    <div class="stat-label">Países Diferentes</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number" data-target="12">0</div>
+                    <div class="stat-label">Anos de Atuação</div>
+                </div>
+            </div>
+            <p class="stats-subtitle">Utilizando a metodologia PR PERSONAL</p>
+        </div>
+    </section>
+
+    <!-- Seção Serviços -->
+    <section class="servicos section" id="servicos">
+        <div class="container">
+            <h2 class="section-title">Serviços disponíveis</h2>
+            <p class="section-subtitle">Soluções personalizadas para atender às suas necessidades!</p>
+            <div class="servicos-grid">
+                <div class="servico-card">
+                    <div class="servico-image">
+                        <img src="banner4.jpeg" alt="Personal Trainer">
+                    </div>
+                    <div class="servico-content">
+                        <h3 class="servico-title">Personal Training </h3>
+                        <p class="servico-description">
+                            Treinamento personalizado individual, adaptado ao seu perfil, objetivos e disponibilidade. 
+                            Receba atenção exclusiva e acompanhamento detalhado em cada sessão para alcançar seus 
+                            objetivos de forma eficiente e segura.
+                        </p>
+                        <a href="https://www.canva.com/design/DAGmrXbHehg/9e_oWJaF_qWM555GPjAvfw/view?utm_content=DAGmrXbHehg&utm_campaign=designshare&utm_medium=link&utm_source=viewer" class="btn-servico" target="_blank">Saiba Mais</a>
+                    </div>
+                </div>
+                <div class="servico-card">
+                    <div class="servico-image">
+                        <img src="s23.png" alt="Personal para Atletas">
+                    </div>
+                    <div class="servico-content">
+                        <h3 class="servico-title">Personal para Atletas esportivos</h3>
+                        <p class="servico-description">
+                            Preparação especializada para atletas de diversas modalidades esportivas. 
+                            Treinamento focado em performance, prevenção de lesões e otimização dos resultados 
+                            competitivos através de metodologia científica e personalizada.
+                        </p>
+                        <a href="https://www.canva.com/design/DAGmrTd1TK4/iRHVoqJe59X9tHYtuIfcaw/view?utm_content=DAGmrTd1TK4&utm_campaign=designshare&utm_medium=link&utm_source=viewer" class="btn-servico" target="_blank">Saiba Mais</a>
+                    </div>
+                </div>
+                <div class="servico-card">
+                    <div class="servico-image">
+                        <img src="get.jpg" alt="Acompanhamento Personalizado">
+                    </div>
+                    <div class="servico-content">
+                        <h3 class="servico-title">Acompanhamento Personalizado para Atletas</h3>
+                        <p class="servico-description">
+                            Suporte completo e personalizado para atletas em busca de alta performance. 
+                            Inclui planejamento de treinos, monitoramento de progresso, ajustes periódicos 
+                            e orientação para maximizar seu potencial esportivo.
+                        </p>
+                        <a href="https://www.canva.com/design/DAGmrfcllRc/iJ7_TGIklLrlNFqMyy38FA/view?utm_content=DAGmrfcllRc&utm_campaign=designshare&utm_medium=link&utm_source=viewer" class="btn-servico" target="_blank">Saiba Mais</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Sobre (História, Missão e Valores) -->
+    <section class="sobre section" id="sobre">
+        <div class="container">
+            <h2 class="section-title">Sobre Paulo Rocha</h2>
+            <div class="sobre-content">
+                <div class="sobre-text">
+                    <div class="sobre-item">
+                        <h3 class="sobre-subtitle">
+                            <i class="fas fa-book-open"></i> História
+                        </h3>
+                        <p>
+                            Nascido no ano de 1992, logo em sua infância foi inserido no meio esportivo, no qual vive até hoje. Aos 12 anos teve a experiência de virar um atleta de base e seguiu até os 17 anos, quando deixou o esporte de alto rendimento para se dedicar exclusivamente a graduação. De lá pra cá, foi colecionando experiências, trabalhando no meio Esportivo e Escolar. No ano de 2020 nasceu a ideia do que hoje chamamos de PR PERSONAL, um trabalho voltado para alcançar o máximo do potencial individual do aluno.
+
+                            
+                        </p>
+                    </div>
+                    <div class="sobre-item">
+                        <h3 class="sobre-subtitle">
+                            <i class="fas fa-bullseye"></i> Missão
+                        </h3>
+                        <p>
+                            Capacitar os nossos clientes a alcançarem os seus objetivos esportivos de fitness e bem-estar através de um acompanhamento personalizado e de qualidade. Além disso, buscamos promover e potencializar um estilo de vida saudável, fornecendo orientação especializada, motivação constante e um ambiente de apoio que inspire mudanças positivas e duradouras na saúde física e mental dos nossos clientes.
+                        </p>
+                    </div>
+                    <div class="sobre-item">
+                        <h3 class="sobre-subtitle">
+                            <i class="fas fa-heart"></i> Visão
+                        </h3>
+                        <p>
+                            Um futuro onde cada indivíduo tem acesso a orientação personalizada e apoio necessário para alcançar o seu máximo potencial de saúde e bem-estar. Aspiramos ser reconhecidos pela nossa excelência, inovação e dedicação em ajudar os atletas a realizarem o seus sonhos. Almejamos criar uma comunidade onde a saúde, o bem-estar e a performance sejam prioridades e onde cada atleta se sinta capacitado e motivado a alcançar os seus objetivos pessoais de performance e qualidade de vida.
+                        </p>
+                    </div>
+                </div>
+                <div class="sobre-image">
+                    <img src="sobrepr.jpeg" alt="Paulo Rocha">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Qualificações Acadêmicas e Especializações -->
+    <section class="qualificacoes section" id="qualificacoes">
+        <div class="container">
+            <h2 class="section-title">Qualificações Acadêmicas e Especializações</h2>
+            <div class="qualificacoes-content">
+                <div class="qualificacoes-card-left">
+                    <img src="quali.jpeg" alt="Paulo Rocha - Qualificações" class="quali-image">
+                    <div class="quali-info">
+                        <h3 class="quali-name">PAULO ROCHA</h3>
+                        <p class="quali-profession">Personal Trainer</p>
+                        <p class="quali-credential">CREF-SC : 019226-G</p>
+                    </div>
+                </div>
+                <div class="qualificacoes-list-right">
+                    <ul class="qualificacoes-list">
+                        <li><i class="fas fa-graduation-cap"></i> Educação Física - Licenciatura</li>
+                        <li><i class="fas fa-graduation-cap"></i> Educação Física - Bacharelado</li>
+                        <li><i class="fas fa-certificate"></i> Especialista em Alta Performance</li>
+                        <li><i class="fas fa-certificate"></i> Especialista em Treinamento Desportivo</li>
+                        <li><i class="fas fa-certificate"></i> Especialista em Ensino e Treinamento do Futsal</li>
+                        <li><i class="fas fa-certificate"></i> Especialista em Educação Física Escolar</li>
+                        <li><i class="fas fa-briefcase"></i> Estágio no Sport Clube Corinthians Paulista</li>
+                        <li><i class="fas fa-dumbbell"></i> DX Treinamento Funcional</li>
+                        <li><i class="fas fa-dumbbell"></i> Xtreme Training Performance - A&D Treinamentos</li>
+                        <li><i class="fas fa-dumbbell"></i> Core e Glúteo - A&D Treinamentos</li>
+                        <li><i class="fas fa-dumbbell"></i> Controle de Carga do Fitness a Alta Performance - A&D Treinamentos</li>
+                        <li><i class="fas fa-dumbbell"></i> Biomecânica - Biomech</li>
+                        <li><i class="fas fa-dumbbell"></i> Avaliação para Alta Performance - A&D Treinamentos</li>
+                        <li><i class="fas fa-dumbbell"></i> Fisiologia Funcional - A&D Treinamentos</li>
+                        <li><i class="fas fa-dumbbell"></i> Periodização para Alta Performance - A&D Treinamentos</li>
+                        <li><i class="fas fa-dumbbell"></i> Potência Funcional - Rafael Winicki</li>
+                        <li><i class="fas fa-dumbbell"></i> Potência e Pliometria - Rafael Winicki</li>
+                        <li><i class="fas fa-dumbbell"></i> Mobilidade e Estabilidade - Rafael Winicki</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Material para Casa -->
+    <section class="material section" id="material">
+        <div class="container">
+            <h2 class="section-title">Aprimore suas habilidades no conforto de sua própria casa!</h2>
+            <div class="material-content-simple">
+                <div class="material-text-simple">
+                    <p>
+                        Acesse meus conteúdos exclusivos e eleve o seu desenvolvimento pessoal. 
+                        Aqui você encontra materiais práticos, diretos e pensados para ajudar você a evoluir no 
+                        seu próprio ritmo, de onde estiver.
+                    </p>
+                    <p>
+                        Explore, aprenda e transforme sua rotina com conhecimento de qualidade — tudo ao alcance de um clique!
+                    </p>
+                    <div class="material-button-container">
+                        <a href="https://go.hotmart.com/S95988532U" class="btn-material" target="_blank">Ver conteudos agora!</a>
+                    </div>
+                </div>
+                <div class="material-image-wrapper">
+                    <img src="ebook (2).jpeg" alt="Conteúdos Exclusivos" class="material-image">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Card Slider -->
+    <section class="card-slider-section section">
+        <div class="container">
+            <h2 class="section-title">Performance Real: Opiniões dos Alunos</h2>
+            <div class="card-slider-wrapper">
+                <button class="slider-btn prev-btn" aria-label="Anterior">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+                <div class="card-slider-container">
+                    <div class="card-slider-track">
+                        <div class="card-slide">
+                            <div class="card-image">
+                                <img src="WhatsApp Image 2025-11-22 at 21.42.27.jpeg" alt="Card 1">
+                                <div class="card-logo-circle">
+                                    <img src="taranto.jpg" alt="Team Logo" class="team-logo">
+                                </div>
+                            </div>
+                            <div class="card-text">
+                                <div class="testimonial-content">
+                                    <h4 class="testimonial-author">Rodrigo Lopes - Digo (ASD Taranto Cálcio A5 🇮🇹)</h4>
+                                    <div class="testimonial-text-wrapper">
+                                        <p class="testimonial-text">Conheço o Paulo a muito tempo, tivemos a oportunidade de jogar juntos na base do Marcílio. Nessas férias, tive a oportunidade de treinar com ele antes de voltar para o início da temporada aqui na Itália, esse período foi fundamental para minha evolução física. Foram treinos planejados, intensos e voltados para as exigências da modalidade. 
+                                            Cheguei na pré-temporada muito mais preparado. Sou muito grato pelo seu trabalho e profissionalismo que vem me ajudando e fazendo diferença para o meu desempenho como atleta profissional de futsal.</p>
+                                    </div>
+                                    <button class="ler-mais-btn" onclick="toggleTestimonial(this)">
+                                        <span class="ler-mais-text">Ler mais</span>
+                                        <i class="fas fa-chevron-down ler-mais-icon"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card-slide">
+                            <div class="card-image">
+                                <img src="WhatsApp Image 2025-11-24 at 11.47.06.jpeg" alt="Card 2">
+                                <div class="card-logo-circle">
+                                    <img src="spire.png" alt="Team Logo" class="team-logo">
+                                </div>
+                            </div>
+                            <div class="card-text">
+                                <div class="testimonial-content">
+                                    <h4 class="testimonial-author">Lucca Signorini - Lucca (Spire Football Club 🇺🇸)</h4>
+                                    <div class="testimonial-text-wrapper">
+                                        <p class="testimonial-text">A metodologia PR Personal foi umas das melhores que eu ja trabalhei, um trabalho que é muito bem estruturado e desenvolvido. Cada dia de treino que vc faz vc já sente uma melhora no que vc está treinando. O treino sempre é intenso e bom, se vc está procurando alguém pra desenvolver seu corpo pro seu esporte e conseguir virar essa chave, o PR Personal é o melhor que vc vai achar. Coloco toda minha confiança no trabalho dele, quando treinei com ele só senti melhora no meu corpo e os treinos são muito fortes e bons pra vc que quer se tornar um atleta e manter seu corpo em forma.</strong></p>
+                                    </div>
+                                    <button class="ler-mais-btn" onclick="toggleTestimonial(this)">
+                                        <span class="ler-mais-text">Ler mais</span>
+                                        <i class="fas fa-chevron-down ler-mais-icon"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card-slide">
+                            <div class="card-image">
+                                <img src="WhatsApp Image 2025-11-22 at 17.00.58.jpeg" alt="Card 3">
+                                <div class="card-logo-circle">
+                                    <img src="coringa.png" alt="Team Logo" class="team-logo">
+                                </div>
+                            </div>
+                            <div class="card-text">
+                                <div class="testimonial-content">
+                                    <h4 class="testimonial-author">Marcos Carneiro - Marcão (Sport Club Corinthians Paulista 🇧🇷)</h4>
+                                    <div class="testimonial-text-wrapper">
+                                        <p class="testimonial-text">Antes de começar a treinar com o Paulo, eu não tinha um planejamento estruturado nem uma periodização adequada — algo essencial para qualquer atleta que busca evolução. Quando iniciei o trabalho com ele, os resultados apareceram imediatamente. Sempre fui apaixonado por treinar, e enxerguei no Paulo essa mesma paixão. Ele ama o que faz, vive o esporte intensamente, e isso torna cada sessão algo especial: ele tem alegria em ensinar, e eu tenho alegria em treinar.
+
+                                            Os treinos são muito bons, realmente de altíssimo nível. Eles elevaram completamente o meu desempenho como jogador e também como pessoa. Evoluí fisicamente, mas principalmente mentalmente. Aprendi a desenvolver resiliência, a entender que mesmo nos dias cansados eu precisava continuar, porque é assim que se chega onde se quer.
+                                            
+                                            Meus pais perceberam a diferença logo na primeira vez que me viram jogar depois que comecei o acompanhamento com o Paulo. Disseram que eu estava mais leve, mais ágil e muito mais confiante — arriscando jogadas que antes eu não tinha coragem de fazer. Essa mudança foi clara não só pra mim, mas pra quem me acompanha de perto.
+                                            
+                                            Treinar com o Paulo mudou a minha vida. Hoje eu amo cada parte do processo, porque sei que é longo, mas vale cada segundo quando se tem ao lado um profissional que vive o sonho junto com você. Sempre que algum amigo me pede indicação de um treinador ou alguém para montar treinos personalizados, eu recomendo o Paulo na hora. Ele sabe o que faz, os resultados são visíveis e além de um treinador excepcional, é um parceiro e amigo que influencia positivamente no nosso dia a dia.
+                                            
+                                            É o melhor. Simples assim.</strong></p>
+                                    </div>
+                                    <button class="ler-mais-btn" onclick="toggleTestimonial(this)">
+                                        <span class="ler-mais-text">Ler mais</span>
+                                        <i class="fas fa-chevron-down ler-mais-icon"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card-slide">
+                            <div class="card-image">
+                                <img src="WhatsApp Image 2025-11-22 at 17.00.59.jpeg" alt="Card 4">
+                                <div class="card-logo-circle">
+                                    <img src="capivariano.jpg" alt="Team Logo" class="team-logo">
+                                </div>
+                            </div>
+                            <div class="card-text">
+                                <div class="testimonial-content">
+                                    <h4 class="testimonial-author">Matheus Henrique Prado - Prado (Capivariano Futebol Clube 🇧🇷)
+                                    </h4>
+                                    <div class="testimonial-text-wrapper">
+                                        <p class="testimonial-text">O Paulo é, sem exagero, um dos profissionais mais completos que já conheci.
+                                            Ele dedica 100% do seu tempo e energia para oferecer o melhor aos seus atletas. A cada treino, ele entrega exatamente o que precisamos, sempre baseado nos testes que ele mesmo aplica — mobilidade, força, alongamento, velocidade ou potência. Nada é aleatório, tudo é pensado.”
+                                            
+                                            Além de se doar totalmente na hora do treino, o Paulo tem algo raro: ele está sempre disponível. No WhatsApp, ele nos orienta com a mesma atenção de sempre — seja com conselhos de campo, ajustes técnicos, orientações fora do treino ou até palavras que motivam. É treinador, é mentor… e, acima de tudo, um amigo presente.
+                                            
+                                            Treinar com o Paulo é ter a certeza de que alguém está ali verdadeiramente comprometido com o nosso progresso, dentro e fora do esporte.</strong></p>
+                                    </div>
+                                    <button class="ler-mais-btn" onclick="toggleTestimonial(this)">
+                                        <span class="ler-mais-text">Ler mais</span>
+                                        <i class="fas fa-chevron-down ler-mais-icon"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card-slide">
+                            <div class="card-image">
+                                <img src="WhatsApp Image 2025-11-22 at 17.01.00.jpeg" alt="Card 5">
+                                <div class="card-logo-circle">
+                                    <img src="joinville.png" alt="Team Logo" class="team-logo">
+                                </div>
+                            </div>
+                            <div class="card-text">
+                                <div class="testimonial-content">
+                                    <h4 class="testimonial-author">Gustavo Gamba - Gamba (Joinville Futsal - JEC KRONA 🇧🇷)</h4>
+                                    <div class="testimonial-text-wrapper">
+                                        <p class="testimonial-text">Conheci o Paulo ainda na infância, e desde aquela época ele já mostrava ser um cara extremamente trabalhador, honesto e focado no que faz. Com o passar dos anos, nossa aproximação só aumentou, e tive a oportunidade de treinar ao lado dele e viver de perto a sua dedicação.
+
+                                            Sou do tipo que sempre quer entender o ‘porquê’ de cada movimento — e o Paulo sempre teve a capacidade de explicar tudo com clareza, técnica e paciência. Ele domina o que faz.
+                                            
+                                            Minha evolução tem muito do trabalho dele. Admiro demais sua postura, seu profissionalismo e a forma como conduz cada treino com propósito. Sempre indico meus amigos e atletas de alto rendimento porque sei que, com o Paulo, nunca tem meia entrega. Pelo contrário: tem excelência.</strong></p>
+                                    </div>
+                                    <button class="ler-mais-btn" onclick="toggleTestimonial(this)">
+                                        <span class="ler-mais-text">Ler mais</span>
+                                        <i class="fas fa-chevron-down ler-mais-icon"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card-slide">
+                            <div class="card-image">
+                                <img src="WhatsApp Image 2025-11-22 at 17.01.01.jpeg" alt="Card 6">
+                                <div class="card-logo-circle">
+                                    <img src="figueira.png" alt="Team Logo" class="team-logo">
+                                </div>
+                            </div>
+                            <div class="card-text">
+                                <div class="testimonial-content">
+                                    <h4 class="testimonial-author">Matheus Eltz - Eltz (Figueirense futebol clube 🇧🇷)</h4>
+                                    <div class="testimonial-text-wrapper">
+                                        <p class="testimonial-text">Primeiramente, gostaria de agradecer por todo o trabalho, paciência e dedicação que o Paulo teve comigo. Cada treino foi fundamental para minha evolução — tanto na parte física quanto dentro de campo.
+                                            Hoje eu vejo o quanto melhorei e como os resultados começaram a aparecer justamente por causa do profissionalismo e do cuidado que ele tem em cada detalhe.
+                                            
+                                            O Paulo é um cara que realmente sabe o que faz. O método dele funciona, entrega resultado e vem me ajudando demais.
+                                            Sou muito grato por ter ele ao meu lado nessa caminhada.</strong></p>
+                                    </div>
+                                    <button class="ler-mais-btn" onclick="toggleTestimonial(this)">
+                                        <span class="ler-mais-text">Ler mais</span>
+                                        <i class="fas fa-chevron-down ler-mais-icon"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card-slide">
+                            <div class="card-image">
+                                <img src="WhatsApp Image 2025-11-22 at 17.01.02.jpeg" alt="Card 7">
+                                <div class="card-logo-circle">
+                                    <img src="itajai2.png" alt="Team Logo" class="team-logo">
+                                </div>
+                            </div>
+                            <div class="card-text">
+                                <div class="testimonial-content">
+                                    <h4 class="testimonial-author">Arthur Maestri Cordeiro - Maestri (Itajai Esporte Clube 🇧🇷)</h4>
+                                    <div class="testimonial-text-wrapper">
+                                        <p class="testimonial-text"> O Paulo, é um profissional extremamente qualificado e dedicado. Desde que comecei a treinar com ele, pude sentir uma evolução constante no meu desempenho e parei de sentir muitas dores que antes me incomodavam, graças aos seus treinos sempre periodizados. Ele tem um olhar atento para os detalhes, corrige cada movimento e sempre busca a melhor forma de me ajudar a melhorar fisicamente, ele também sempre que possível busca me dar dicas de dentro e fora do campo.
+
+                                            Além da competência, o que mais admiro no Paulo é a disponibilidade. Ele está sempre pronto para ajudar, tirar dúvidas, ajustar treinos e oferecer apoio, mesmo nos dias mais difíceis. Sua dedicação faz toda a diferença na minha evolução e me motiva a continuar buscando meu melhor.
+                                            
+                                            Sou muito grato por ter um profissional como ele ao meu lado.</strong></p>
+                                    </div>
+                                    <button class="ler-mais-btn" onclick="toggleTestimonial(this)">
+                                        <span class="ler-mais-text">Ler mais</span>
+                                        <i class="fas fa-chevron-down ler-mais-icon"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card-slide">
+                            <div class="card-image">
+                                <img src="WhatsApp Image 2025-11-22 at 17.01.03.jpeg" alt="Card 8">
+                                <div class="card-logo-circle">
+                                    <img src="semtime.png" alt="Team Logo" class="team-logo">
+                                </div>
+                            </div>
+                            <div class="card-text">
+                                <div class="testimonial-content">
+                                    <h4 class="testimonial-author">Leonardo Vedana - Vedana (Atleta amador multi campeão)</h4>
+                                    <div class="testimonial-text-wrapper">
+                                        <p class="testimonial-text">Sou um atleta amador. Passei a vida inteira dedicado ao futebol, treinando todos os dias, acreditando que estava no caminho certo. Antes de conhecer o Paulo, eu treinava de forma intuitiva, achando que intensidade significava evolução. Mas eu estava enganado.
+                                            O excesso de treino, a falta de descanso… tudo isso estava sobrecarregando meus músculos, minhas articulações, e limitando meu desempenho.
+                                            
+                                            Quando entrei para o projeto com o Paulo, tudo mudou. Aprendi a treinar melhor, a descansar de verdade e a atingir um nível de rendimento que eu nunca tinha experimentado. Hoje, entro em campo mais forte, mais preparado e mais consciente do meu corpo.
+                                            
+                                            Para quem realmente gosta de competir, para quem busca alto rendimento — aqui é o lugar certo.</strong></p>
+                                    </div>
+                                    <button class="ler-mais-btn" onclick="toggleTestimonial(this)">
+                                        <span class="ler-mais-text">Ler mais</span>
+                                        <i class="fas fa-chevron-down ler-mais-icon"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <button class="slider-btn next-btn" aria-label="Próximo">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+            </div>
+            <div class="slider-dots">
+                <span class="dot active" data-slide="0"></span>
+                <span class="dot" data-slide="1"></span>
+                <span class="dot" data-slide="2"></span>
+                <span class="dot" data-slide="3"></span>
+                <span class="dot" data-slide="4"></span>
+                <span class="dot" data-slide="5"></span>
+                <span class="dot" data-slide="6"></span>
+                <span class="dot" data-slide="7"></span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Redes Sociais -->
+    <section class="redes-sociais section" id="redes-sociais">
+        <div class="container">
+            <h2 class="section-title">Me siga nas Redes Sociais</h2>
+            <p class="section-subtitle">Acompanhe dicas, treinos e conteúdos exclusivos e gratuitos!</p>
+            <div class="instagram-posts">
+                <div class="instagram-post">
+                    <a href="https://www.instagram.com/prpersonal.oficial/" class="post-link" target="_blank">
+                        <img src="i1.jpeg" alt="Post Instagram 1">
+                        <div class="post-overlay">
+                            <i class="fab fa-instagram"></i>
+                        </div>
+                    </a>
+                </div>
+                <div class="instagram-post">
+                    <a href="https://www.instagram.com/prpersonal.oficial/" class="post-link" target="_blank">
+                        <img src="i2.jpeg" alt="Post Instagram 2">
+                        <div class="post-overlay">
+                            <i class="fab fa-instagram"></i> 
+                        </div>
+                    </a>
+                </div>
+                <div class="instagram-post">
+                    <a href="https://www.instagram.com/prpersonal.oficial/" class="post-link" target="_blank">
+                        <img src="i3.jpeg" alt="Post Instagram 3">
+                        <div class="post-overlay">
+                            <i class="fab fa-instagram"></i>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" id="contato">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3 class="footer-title">Contato</h3>
+                    <div class="footer-contact">
+                        <a href="https://wa.me/554784267501" class="contact-item" target="_blank">
+                            <i class="fab fa-whatsapp"></i>
+                            <span>+55 47 8426-7501</span>
+                        </a>
+                        <a href="mailto:contato@paulorocha.com" class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <span>paulorochaedfisica@hotmail.com</span>
+                        </a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <img src="logopaulo2.png" alt="Paulo Rocha" class="footer-logo">
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Todos os direitos reservados a <strong>Paulo Rocha</strong></p>
+                <p class="footer-credit">
+                    Criado por <strong>Followbay</strong> 
+                    <a href="https://www.followbay.com/pt" target="_blank" class="followbay-link" aria-label="FollowBay">
+                        <img src="follow.png" alt="FollowBay" class="followbay-icon">
+                    </a>
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Botão WhatsApp Flutuante -->
+    <a href="https://wa.me/554784267501" class="whatsapp-float" target="_blank" aria-label="WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+</html>
